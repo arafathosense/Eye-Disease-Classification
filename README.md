@@ -3,6 +3,7 @@ This project leverages deep learning techniques to classify fundus images into f
 
 <img width="1450" height="495" alt="image" src="https://github.com/user-attachments/assets/e8405e8d-af3f-4e5e-bdee-d46de8932837" />
 <img width="1448" height="495" alt="image" src="https://github.com/user-attachments/assets/a0d82620-b6b4-493c-b914-e6ab0787e83c" />
+<img width="1450" height="495" alt="image" src="https://github.com/user-attachments/assets/feaa7bb9-3d90-4e79-8ac8-abfa1a603935" />
 <img width="1189" height="590" alt="image" src="https://github.com/user-attachments/assets/2a65404f-b899-460c-8d3e-9c1781fc9a65" />
 <img width="790" height="590" alt="image" src="https://github.com/user-attachments/assets/a246041b-bd78-48ef-b5c9-ab76b71acab2" />
 <img width="590" height="390" alt="image" src="https://github.com/user-attachments/assets/211a53ac-b34d-4b2e-a49a-7737709bcf24" />
